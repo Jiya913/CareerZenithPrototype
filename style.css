@@ -1,0 +1,95 @@
+body {
+    font-family: 'Google Sans', sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+.logo {
+    margin-bottom: 20px;
+}
+h1 {
+    color: #1a73e8;
+    margin-bottom: 10px;
+}
+p {
+    color: #5f6368;
+    margin-bottom: 30px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+}
+label {
+    font-weight: 500;
+    text-align: left;
+    margin-bottom: 8px;
+    color: #3c4043;
+}
+textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #dadce0;
+    font-family: inherit;
+    font-size: 16px;
+    margin-bottom: 20px;
+    resize: vertical;
+}
+button {
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+button:hover {
+    background-color: #185abc;
+}
+.hidden {
+    display: none;
+}
+#loading {
+    margin-top: 20px;
+}
+.spinner {
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #1a73e8;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+    margin: 20px auto;
+}
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+#results-container {
+    margin-top: 30px;
+    text-align: left;
+    background-color: #e8f0fe;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #d2e3fc;
+}
+#results {
+    white-space: pre-wrap; /* Important for formatting the AI response */
+    line-height: 1.6;
+}

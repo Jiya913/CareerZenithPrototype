@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerZenith AI - Prototype</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <img src="https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_clr_74x24px.svg" alt="Google Logo" class="logo">
+        <h1>CareerZenith AI Prototype</h1>
+        <p>Your personal co-pilot for tomorrow's careers, right here in Shrirampur!</p>
+
+        <form id="profile-form">
+            <label for="subjects">What are your favorite subjects or topics?</label>
+            <textarea id="subjects" rows="3" placeholder="e.g., Physics, creative writing, Indian history..."></textarea>
+
+            <label for="hobbies">What are your hobbies and interests?</label>
+            <textarea id="hobbies" rows="3" placeholder="e.g., Gaming, debating, trekking, social work..."></textarea>
+
+            <button type="submit">Generate My Career Path</button>
+        </form>
+
+        <div id="loading" class="hidden">
+            <div class="spinner"></div>
+            <p>Analyzing your unique profile...</p>
+        </div>
+
+        <div id="results-container" class="hidden">
+            <h2>Your Personalized Recommendation:</h2>
+            <div id="results"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
